@@ -1,1 +1,1 @@
-# Sugarcane_Leafs_Disease_Detections_UAV-s
+# Sugarcane_Leafs_Disease_Detections_UAVs
